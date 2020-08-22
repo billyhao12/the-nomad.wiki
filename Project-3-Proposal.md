@@ -37,3 +37,7 @@ Back End Team:
 * Heather
 
 ## Project Management
+
+## Schedule
+
+## Design
