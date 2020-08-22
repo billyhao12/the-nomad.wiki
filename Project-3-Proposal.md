@@ -5,8 +5,6 @@ Week 1: A detailed plan of action with the following:
 * A screenshot of your Jira, Trello, or Project Management Board that shows breakdown of tasks assigned to group members with a schedule.
 * A set of DETAILED screen-by-screen design layouts with annotations describing all UI/UX components and all data relevant to the screen.(See slide show for an example of a UI/UX flow)
 
-# Project 3 Proposal
-
 ## Overview
 
 This is a community driven publication application with forum discussion. It utilizes GPS location to emphasize the area of relevance to an article's publication, with a radius in which other users can interact with an article's forum discussion.
