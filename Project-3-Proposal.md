@@ -38,7 +38,7 @@ Back End Team:
 
 ## Project Management
 
-## Schedule
+https://app.clickup.com/8406563/v/l/4-10617731-1
 
 ## Design
 
