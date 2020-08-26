@@ -41,3 +41,18 @@ Back End Team:
 ## Schedule
 
 ## Design
+
+
+Home Page:
+
+![Home Page](https://github.com/billyhao12/the-nomad/blob/master/screenshots/FigmaDesign/Home.png)
+
+
+Submitting an Article:
+
+![Submitting an Article](https://github.com/billyhao12/the-nomad/blob/master/screenshots/FigmaDesign/SubmitArticle.png)
+
+
+A Signed-in User's Page:
+
+![User Page](https://github.com/billyhao12/the-nomad/blob/master/screenshots/FigmaDesign/UserPage.png)
