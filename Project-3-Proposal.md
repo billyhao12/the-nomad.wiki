@@ -53,6 +53,6 @@ Submitting an Article:
 ![Submitting an Article](https://github.com/billyhao12/the-nomad/blob/master/screenshots/FigmaDesign/SubmitArticle.png)
 
 
-A Signed-in User's Page:
+User Profile Page:
 
-![User Page](https://github.com/billyhao12/the-nomad/blob/master/screenshots/FigmaDesign/UserPage.png)
+![User Profile Page](https://github.com/billyhao12/the-nomad/blob/master/screenshots/FigmaDesign/UserPage.png)
